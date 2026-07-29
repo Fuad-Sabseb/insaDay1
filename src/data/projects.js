@@ -1,0 +1,58 @@
+export const projects = [
+  {
+    id: "ecommerce",
+    title: "Abajifar E-Commerce Store",
+    tag: "Web App",
+    size: "lg",
+    description:
+      "A full e-commerce platform for browsing, managing, and purchasing electronic products online, with a focus on a clean checkout flow.",
+    stack: ["React", "Node.js", "REST API"],
+    href: "https://github.com/Fuad-Sabseb/E-commerse.git",
+  },
+  {
+    id: "campushub",
+    title: "CampusHub",
+    tag: "MERN Stack",
+    size: "lg",
+    description:
+      "A production-ready university management system covering student records, courses, and administration on the MERN stack.",
+    stack: ["MongoDB", "Express", "React", "Node.js"],
+    href: "https://github.com/Fuad-Sabseb/CampusHub-full-stack-website.git",
+  },
+  {
+    id: "telegram-bot",
+    title: "Telegram Bot",
+    tag: "Automation",
+    size: "sm",
+    description: "A Telegram bot that automates repetitive tasks and serves information on demand.",
+    stack: ["Node.js", "Telegram API"],
+    href: "https://github.com/Fuad-Sabseb/Bot.git",
+  },
+  {
+    id: "mini-app",
+    title: "Telegram Mini App",
+    tag: "Mini App",
+    size: "sm",
+    description: "A mini application built for Telegram to enhance user interaction inside chat.",
+    stack: ["React", "Telegram SDK"],
+    href: "https://github.com/Fuad-Sabseb/mini-app.git",
+  },
+  {
+    id: "api-integration",
+    title: "API Integration Suite",
+    tag: "Integration",
+    size: "sm",
+    description: "Seamless integration of third-party APIs into existing products for enhanced functionality.",
+    stack: ["Node.js", "REST"],
+    href: "https://github.com/Fuad-Sabseb/spec-backend-journey.git",
+  },
+  {
+    id: "task-api",
+    title: "Task Management API",
+    tag: "Backend",
+    size: "sm",
+    description: "A robust backend API for a task management application, built for speed and type safety.",
+    stack: ["NestJS", "Prisma", "SQLite"],
+    href: "https://github.com/Fuad-Sabseb/mini-app.git",
+  },
+];
